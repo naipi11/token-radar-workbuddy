@@ -1,0 +1,7 @@
+# Generated run output. main.ts writes it at run time; the checked-in
+# board.json / data.js / dossier.json are the artifacts of the sealed snapshot.
+out/
+*.log
+.DS_Store
+node_modules/
+.env
