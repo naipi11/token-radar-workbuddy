@@ -1,10 +1,10 @@
 # Token Launch Radar
 
-[![make.fun token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/c/token-radar-01)
-[![rank](https://make.fun/badge/token-radar-01/naipi11/token-radar-workbuddy/rank.svg)](https://make.fun/c/token-radar-01)
-[![reward](https://make.fun/badge/token-radar-01/naipi11/token-radar-workbuddy/reward.svg)](https://make.fun/c/token-radar-01)
+[![make.fun token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/naipi11/token-radar-workbuddy/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/naipi11/token-radar-workbuddy/reward.svg)](https://make.fun/bounty/token-radar-01)
 
-A token launch radar for the [make.fun token-radar-01](https://make.fun/c/token-radar-01)
+A token launch radar for the [make.fun token-radar-01](https://make.fun/bounty/token-radar-01)
 bounty. It reads the sealed DeFiLlama snapshot and ranks the protocols that
 **record no token** by an implied fully diluted token value, with a concrete
 farm plan on every row.
